@@ -7,7 +7,7 @@ The demo uses a simple NBA Scores API to showcase how Tekton builds, tests, and 
 ![Tekton](https://img.shields.io/badge/Tekton-0.65+Triggers_0.36-FD495C?logo=tekton&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.32-326CE5?logo=kubernetes&logoColor=white)
 ![Minikube](https://img.shields.io/badge/Minikube-local-F7B93E?logo=kubernetes&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.15-3776AB?logo=python&logoColor=white)
 
 > 📝 **Read the full walkthrough on Medium:** *(link to be added after publishing)*
 

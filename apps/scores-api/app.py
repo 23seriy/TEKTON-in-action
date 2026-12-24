@@ -180,7 +180,7 @@ def build_info():
         "version": VERSION,
         "build_id": BUILD_ID,
         "builder": "Tekton Pipelines",
-        "runtime": "Python 3.12 + Flask",
+        "runtime": "Python 3.15 + Flask",
     })
 
 
