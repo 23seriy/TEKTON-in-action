@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/apps/scores-api"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "[deps] "
+
+  # Tracks the application image. The python image used by the Tekton
+  # lint-code Task is not a Dockerfile and is not scanned by Dependabot.
+  - package-ecosystem: "docker"
+    directory: "/apps/scores-api"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "[deps] "
